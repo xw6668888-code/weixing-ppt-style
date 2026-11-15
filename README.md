@@ -19,7 +19,8 @@ git clone https://github.com/xw6668888-code/weixing-ppt-style.git
 ```text
 使用 $weixing-ppt-style，根据我提供的材料制作12页中文科研汇报PPT。
 如果只有文字，请按页面目的检索网页或论文配图、生成概念插画或画原生示意图，实际取得并嵌入素材。
-先按内容关系选择整页结构，再组织图文相框、嵌套模块、标题条和连接线。
+先保留材料中的具体对象、操作、条件和证据，再选整页结构；把依赖、映射、分支和反馈实际画出来，不能仅写成名词清单。
+长稿先校准代表页，再扩展全篇；保持原来的图文相框、嵌套模块、标题牌和连接习惯。
 保留必要信息和真实证据，导出后逐页检查边角、遮挡、换行和可读性。
 ```
 
@@ -31,6 +32,8 @@ git clone https://github.com/xw6668888-code/weixing-ppt-style.git
 - 文字版式检索脚本和可编辑组件辅助代码。
 - 圆角标题带共用轮廓、虚线框居中实色标题牌等细节规则。
 - 纯文字/少图流程：按内容选取网页实图、论文原图、生成概念图或可编辑示意，保留来源与图文对应关系。
+
+设计与验收主线：[内容到页面设计](weixing-ppt-style/references/design-translation.md)。
 
 入口：[SKILL.md](weixing-ppt-style/SKILL.md)。重点参考：[组件语法](weixing-ppt-style/references/component-grammar.md)、[整页搭法](weixing-ppt-style/references/composition-playbook.md)、[质量检查](weixing-ppt-style/references/quality-checks.md)。
 
@@ -53,4 +56,4 @@ python weixing-ppt-style/scripts/query_layouts.py --query "科学证据" --profi
 
 分享版根据文字规则重建版式，实际效果仍取决于当前材料和逐页视觉检查。不要把素材不足补成虚构结果，也不要将整页截图作为可编辑PPT交付。用户另给明确模板时以该模板为准。
 
-当前发布为 `2.3-share`。`skill-manifest.json` 记录本次技能文件的大小和SHA-256，便于核对完整性。
+当前发布为 `2.4-share`。`skill-manifest.json` 记录本次技能文件的大小和SHA-256，便于核对完整性。

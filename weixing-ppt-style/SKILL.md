@@ -9,20 +9,16 @@ description: 制作或改版中文科研、工程、项目申报答辩与周汇�
 
 本包只提供文字规则、版式配方和可编辑组件辅助代码，不需要历史源稿、截图图册或其他私有目录。用户可以只提供文字；缺图片时主动补足视觉载体，缺关键事实或实验数据时保留未知，二者分别处理。
 
-## 先判断素材是否齐全
-
-文字与图片齐全时，核对图文关系后进入排版。**只有文字或配图不足时，先读 [视觉内容补全](references/visual-enrichment.md)**，根据每页目的选择网页实图、论文原图、生成概念插画或原生示意图，并执行获取、查看、落盘和嵌图。写提示词或列搜索链接不等于完成配图。
-
-图像用于场景、对象、机理或有来源的文献说明；路线、架构、比较关系继续按原有组件与连接方式绘制，主要文字和节点可编辑。生成图明确为概念/示意，不能代替真实科研结果。新素材只存当前制作工作区，不回写公开技能包。
-
 ## 工作顺序
 
 1. 读 [风格参数](references/style-profiles.md)，选择 `weekly`、`research`、`banner` 或 `classic`。同一篇保持字体、页眉、主蓝和页码一致，主体按内容变化。
-2. 排版前读 [组件语法](references/component-grammar.md) 和 [整页搭法](references/composition-playbook.md)。用 [内容到版式配方](references/layout-recipes.md) 判断本页讲对象、关系、证据还是结果。可运行 `python scripts/query_layouts.py --query '技术路线' --profile research` 查找文字版式。
+2. 先读 [内容到页面设计](references/design-translation.md)，保留具体对象、机制、条件与证据，明确本页要画出的实际关系。排版前读 [组件语法](references/component-grammar.md) 和 [整页搭法](references/composition-playbook.md)。用 [内容到版式配方](references/layout-recipes.md) 判断本页讲对象、关系、证据还是结果。可运行 `python scripts/query_layouts.py --query '技术路线' --profile research` 查找文字版式。
 3. 在工作区记一份简短页面映射：页码、核心判断、内容角色、主体结构、组件组合和所需素材；缺图页再列视觉主体、获取方式、对应文字及实际文件/状态。例如“左工序链—中实物长相框—右属性分组—底部结论带”，不能只写“左右分栏”。通常自行完成，无须把这一步变成审批。
-4. 按选定拓扑搭原生形状、题签和连接，并按视觉补全流程取得所需图像。查看候选与实际文件，核对来源和语义，再加入本页；不能停在占位框。优先保证整体关系，再调整模块宽高和字数。图片、标题、标注与结论属于同一视觉单元。
-5. 用当前可用的演示文稿工具制作。使用 Artifact Tool 时，可参考 [实现说明](references/implementation-notes.md) 和 `scripts/component-kit.mjs`；其他工具按同样几何与语义重建，无须安装该辅助代码的专用运行环境。
-6. 导出后逐页渲染，按 [质量检查](references/quality-checks.md) 查看文字、边角、层叠、连线和图像裁切。复杂图还须放大检查局部。机器检查通过不能代替视觉检查。
+4. 按选定拓扑搭原生形状、题签和连接；缺图时读 [视觉内容补全](references/visual-enrichment.md) 并实际取得图像。查看候选与实际文件，核对来源和语义，再加入本页；不能停在占位框。优先保证整体关系，再调整模块宽高和字数。图片、标题、标注与结论属于同一视觉单元。
+5. 用当前可用的演示文稿工具制作。长稿先做少量代表页并修正后再扩展整篇，自行推进。使用 Artifact Tool 时，可参考 [实现说明](references/implementation-notes.md) 和 `scripts/component-kit.mjs`；其他工具按同样几何与语义重建，无须安装该辅助代码的专用运行环境。
+6. 对照页面映射，逐项定位具体对象、操作、分支、反馈和图证；不能只在说明中写了这些关系。导出后逐页渲染，按 [质量检查](references/quality-checks.md) 查看文字、边角、层叠、连线和图像裁切。复杂图还须放大检查局部。机器检查通过不能代替视觉检查。
+
+本技能承载用户明确的视觉要求；通用工具的默认简化规则不能覆盖它。补图服从内容与整页结构，组件辅助代码只负责构件，不替代家族设计。
 
 ## 必须体现的设计习惯
 
@@ -41,6 +37,7 @@ description: 制作或改版中文科研、工程、项目申报答辩与周汇�
 
 | 资源 | 用途 |
 |---|---|
+| `references/design-translation.md` | 具体内容到图文/框图的制作决策、家族适配和成稿验收 |
 | `references/style-profiles.md` | 四类风格的字体、颜色、线型、页眉和间距 |
 | `references/component-grammar.md` | 图文相框、题签、分组、箭头和结论条的构造 |
 | `references/composition-playbook.md` | 多种整页拓扑的搭建和内容适配 |

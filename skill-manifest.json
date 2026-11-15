@@ -1,27 +1,32 @@
 {
   "skill": "weixing-ppt-style",
-  "version": "2.3-share",
+  "version": "2.4-share",
   "distribution": "rules-and-code",
   "files": [
     {
       "path": "weixing-ppt-style/agents/openai.yaml",
-      "bytes": 511,
-      "sha256": "b34099a645f72dd0e446c57b23abe5e0c774af3deddf64a96e2d229bdd740f79"
+      "bytes": 469,
+      "sha256": "38a4fa1a93786ab663be18d49995a3bacda434a968fdbd531e6d0272bf405470"
     },
     {
       "path": "weixing-ppt-style/references/component-grammar.md",
-      "bytes": 8710,
-      "sha256": "7215aa7d96f473c05dd56db03620068cd77fb3777998dbfadb9e92f587c7d8d2"
+      "bytes": 8919,
+      "sha256": "70d8b6b02c414c918ffc8a610c45a184ed3bf7bc1f67a301d9a4cfbb052bf11b"
     },
     {
       "path": "weixing-ppt-style/references/composition-playbook.md",
-      "bytes": 8307,
-      "sha256": "f940a2915b4ce65dc54c794d90cb6a9a0317b306eef71fdc4cc0a4682f3d5e48"
+      "bytes": 8518,
+      "sha256": "af24c04e9f601b081e8340c1eede401e8359dbd71122577ffed58235bb56e7e0"
+    },
+    {
+      "path": "weixing-ppt-style/references/design-translation.md",
+      "bytes": 9137,
+      "sha256": "3375f5f2891cb86869cd975bc577a858755fb185c377b1f160c394353a76b77a"
     },
     {
       "path": "weixing-ppt-style/references/implementation-notes.md",
-      "bytes": 3371,
-      "sha256": "9dbb1e572af09e5def7e6d69a50854f6e93dd55a975b541bdfd1e16a352c9a00"
+      "bytes": 4400,
+      "sha256": "14a8abd810c01606702b9a193b952ca964a224611cc912ec28e0dea3f663f420"
     },
     {
       "path": "weixing-ppt-style/references/layout-patterns.json",
@@ -35,8 +40,8 @@
     },
     {
       "path": "weixing-ppt-style/references/quality-checks.md",
-      "bytes": 3689,
-      "sha256": "88da6cf6f9ec25fe48000becb0d316f0ffc57ed45133d461517318895b0f185a"
+      "bytes": 5167,
+      "sha256": "ba01b7fa6a61acaabb87cdb5d0ab38c31bb48e3dc91b3ca04267e7f05539d30b"
     },
     {
       "path": "weixing-ppt-style/references/style-profiles.md",
@@ -45,13 +50,13 @@
     },
     {
       "path": "weixing-ppt-style/references/version.json",
-      "bytes": 406,
-      "sha256": "7a5327ec24ebf3bd33104cce706f54be177680f6658561f8b079aebbd4520211"
+      "bytes": 1635,
+      "sha256": "97f63ab8bd1fbface554c9252f2a8a20158daacc83d1973384fff6aaa3c6fdb5"
     },
     {
       "path": "weixing-ppt-style/references/visual-enrichment.md",
-      "bytes": 12617,
-      "sha256": "4366341399168258be7df3a653b46d6b77da0856a60f759be1a16fa71fa3f372"
+      "bytes": 13036,
+      "sha256": "0918783bfb8a6cf811bf7ed0156a9df18d50b0787f78a3e5ac9875eea06fa210"
     },
     {
       "path": "weixing-ppt-style/scripts/component-kit.mjs",
@@ -60,13 +65,13 @@
     },
     {
       "path": "weixing-ppt-style/scripts/query_layouts.py",
-      "bytes": 1308,
-      "sha256": "a8f5e25fd4956c0757192404a8bed1f845bb4601055535cbf0ab788f368611a8"
+      "bytes": 2968,
+      "sha256": "d7db83004f58c0bba126a64157bd7d596d884dd785964f1190f627caf76dbaff"
     },
     {
       "path": "weixing-ppt-style/SKILL.md",
-      "bytes": 6564,
-      "sha256": "c8690c98bfed64f696cf7ef28a4b927c0007f5a2d1b303c7a98f3f6cf57a9186"
+      "bytes": 6573,
+      "sha256": "ad1758c9454b2d57886a92468b21b56589f59f89b8ab69c5f17d6fbda2d3b121"
     }
   ]
 }
