@@ -1,6 +1,6 @@
 interface:
-  display_name: "科研汇报PPT风格（分享版）"
-  short_description: "按原有字体、图文组件和框图关系复现饱满科研PPT，保留具体机制并主动补足配图"
-  default_prompt: "使用 $weixing-ppt-style，按我的风格把材料中的具体对象、机制和证据组织成图文丰富的PPT；先校准代表页，缺图时主动补充，逐页核对内容、关系和视觉效果。"
+  display_name: "我的科研汇报PPT风格"
+  short_description: "按内容选取科研图文、框图和证据版式，补足配图并检查成稿细节"
+  default_prompt: "使用 $weixing-ppt-style 按我的科研汇报习惯制作 PPT，保留原文机制，选取合适的图文版式，缺图时主动补充并逐页核对成稿。"
 policy:
   allow_implicit_invocation: true

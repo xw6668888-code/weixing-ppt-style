@@ -1,13 +1,13 @@
 {
-  "version": "2.4-share",
-  "updated": "2026-11-15",
+  "version": "3.0-share",
   "distribution": "rules-and-code",
-  "style_profiles": 4,
-  "component_patterns": 12,
-  "page_patterns": 17,
   "bundled_presentations": 0,
   "bundled_images": 0,
   "requires_private_resources": false,
+  "updated": "2026-12-14",
+  "style_profiles": 4,
+  "component_patterns": 12,
+  "page_patterns": 29,
   "text_only_input": true,
   "visual_enrichment_routes": [
     "web-image",
@@ -15,27 +15,11 @@
     "concept-generation",
     "native-diagram"
   ],
-  "style_fidelity_revision": {
-    "layout_references": "shared guidance uses semantic names; local numbering kept local",
-    "content_translation": "specific objects, operations, conditions, evidence and actual relationships",
-    "acceptance": "content, relationship, style, visual and package checks kept separate",
-    "validation": {
-      "original_pages_visually_audited": 13,
-      "style_families_exercised": [
-        "research",
-        "weekly",
-        "classic",
-        "banner"
-      ],
-      "new_sample_pages": 8,
-      "independent_text_only_forward_pages": 2,
-      "authoring_test_distribution": "full local skill",
-      "text_only_route_exercised": "editable native illustration, diagrams and table",
-      "native_powerpoint_render_review": "8 pages; final compilation matches reviewed individual renders",
-      "package_layout_and_first_party_import": "passed; zero final findings and warnings",
-      "distribution_queries": "all four profiles, aliases and empty/limit boundaries passed",
-      "web_search_and_image_generation_retested": false,
-      "acceptance_scope": "Representative pages only; does not establish all topics or future outputs; user visual acceptance not yet recorded"
-    }
-  }
+  "tools": [
+    "query_layouts.py",
+    "layout_atlas.py",
+    "component-kit.mjs",
+    "audit_pptx.py"
+  ],
+  "quality_scope": "Structural review and rendered examples. Review visual fidelity, evidence and source rights on the actual deck."
 }

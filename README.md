@@ -1,59 +1,54 @@
-# weixing-ppt-style 
+# weixing-ppt-style · 中文科研汇报排版
 
-用于中文科研、工程、项目申报答辩和周汇报的PPT设计技能。通过文字版式配方、组件语法与辅助代码，组织内容饱满、样式丰富、层级清楚的图文页面。
+面向科研周报、项目申报、论文讨论和技术答辩。让一页 PPT 能说清研究对象、做法、约束和证据。可提供已有 PPT、文字和图片，也可以只给文字。
 
-**公开版本仅包含文字规则、JSON索引和代码，不附带原始PPT、模板文件、截图、照片、标识或原项目资料。** 使用时可以只提供文字和页数要求；技能会按内容主动寻找或制作配图。已有真实数据与图片时一并提供。
+**3.0-share 是仅含技能的公开版。** 这里提供排版说明、构图数据和辅助代码。下载仓库不会附带原始 PPT、模板、截图、照片、标识或私人图册。使用时请准备本次项目的材料。按需取得的配图保存在当次项目目录。
 
-## 安装与调用
+## 安装和调用
 
-下载本仓库ZIP，或执行：
+下载本仓库的 ZIP 或执行下列命令。
 
-```shell
+~~~sh
 git clone https://github.com/xw6668888-code/weixing-ppt-style.git
-```
+~~~
 
-将仓库内完整的 `weixing-ppt-style` 文件夹复制到个人Codex技能目录。Windows默认位置为 `%USERPROFILE%\.codex\skills\weixing-ppt-style`；其他系统通常为 `~/.codex/skills/weixing-ppt-style`。已有同名技能时先备份，再决定是否替换。
+将仓库内含有 [SKILL.md](weixing-ppt-style/SKILL.md) 的整个 `weixing-ppt-style` 子目录放到 Codex 个人技能目录下。Windows 通常为 `%USERPROFILE%\.codex\skills`，其他平台通常为 `~/.codex/skills`。已有同名版本时先备份，以免覆盖私人资源。在新会话里直接调用。
 
-调用示例：
+> 请用 $weixing-ppt-style 把以下材料制作成 12 页中文项目答辩 PPT。保留原文中的操作和条件。图不够时查原始网页或论文，概念图请标明用途。框图和文字要可编辑。导出后逐页查看，检查图注、连线、留白和题签。
 
-```text
-使用 $weixing-ppt-style，根据我提供的材料制作12页中文科研汇报PPT。
-如果只有文字，请按页面目的检索网页或论文配图、生成概念插画或画原生示意图，实际取得并嵌入素材。
-先保留材料中的具体对象、操作、条件和证据，再选整页结构；把依赖、映射、分支和反馈实际画出来，不能仅写成名词清单。
-长稿先校准代表页，再扩展全篇；保持原来的图文相框、嵌套模块、标题牌和连接习惯。
-保留必要信息和真实证据，导出后逐页检查边角、遮挡、换行和可读性。
-```
+## 怎样选择版式
 
-## 包含什么
+全篇固定一个外观家族。正文按要讲的关系组织。详见 [内容到构图的实例](weixing-ppt-style/references/selection-examples.md) 和 [整页搭法](weixing-ppt-style/references/composition-playbook.md)。
 
-- 四类风格：日常科研 `weekly`、正式项目 `research`、科技答辩 `banner`、清浅申报 `classic`。
-- 12类组件规则、17种整页结构，以及常见汇报内容到版式的路由。
-- 字体层级、颜色、边框、图注、局部放大、箭头语义与视觉检查方法。
-- 文字版式检索脚本和可编辑组件辅助代码。
-- 圆角标题带共用轮廓、虚线框居中实色标题牌等细节规则。
-- 纯文字/少图流程：按内容选取网页实图、论文原图、生成概念图或可编辑示意，保留来源与图文对应关系。
+| 要讲的问题 | 适合的正文 |
+| --- | --- |
+| 项目分成哪些任务，各自交付什么 | 共同需求、编号任务列和共同目标。列内画不同的方法及对象 |
+| 结构图里哪几处值得细讲 | 大图配同号侧注，必要时加局部图，定位线落在相应部位 |
+| 哪些操作并行，哪个结果需要重做 | 分支树、技术泳道、条件出口及有依据的回路 |
+| 两组结果能否直接对照 | 总图定位、同尺度局部、工况与一组可追溯的量化比较 |
+| 只有研究计划，还缺实测结果 | 展示方法、对象和验证条件，保留未知项 |
 
-设计与验收主线：[内容到页面设计](weixing-ppt-style/references/design-translation.md)。
+- `research` 采用章节导航与可选课题横带，`weekly` 采用白底蓝题与菱形主题。
+- `classic` 采用清浅题带、细边框及不等高图组，`banner` 采用深蓝横幅和红侧签总述。
+- 共 29 种整页构图和 12 类组件。正文坐标按可用宽高的百分比给出。图幅、分支数和文字长度变化时随之调整。
+- [配图说明](weixing-ppt-style/references/visual-enrichment.md) 覆盖网页、论文、概念生图及可编辑示意图。实际检索、生成和渲染取决于运行环境。保留素材来源，核对配图授权与使用范围。
 
-入口：[SKILL.md](weixing-ppt-style/SKILL.md)。重点参考：[组件语法](weixing-ppt-style/references/component-grammar.md)、[整页搭法](weixing-ppt-style/references/composition-playbook.md)、[质量检查](weixing-ppt-style/references/quality-checks.md)。
+## 离线预览和成稿检查
 
-只有文字时重点使用 [视觉内容补全](weixing-ppt-style/references/visual-enrichment.md)。图片检索、生图与PPT制作使用当前环境可用的工具，技能本身不捆绑生图模型或API密钥。来源图、生成图及论文保存在当前PPT工作区，不会随技能下载。工具不可用时按实际能力改用原生示意并说明限制；主要框图、标题、标注与连接仍可编辑。
+从仓库内的技能子目录运行。三个 Python 脚本只需 Python 3.9 或更新版本的标准库，输出文件名请使用新路径。
 
-## 检索版式
+~~~sh
+cd weixing-ppt-style
+python scripts/layout_atlas.py --out ../版式图册.html
+python scripts/query_layouts.py --query "条件判断" --profile research --limit 2 --brief
+python scripts/query_layouts.py --query "经费预算" --profile weekly --adapt
+python scripts/audit_pptx.py ../成稿.pptx --out ../检查.json
+~~~
 
-在仓库目录中运行：
+打开生成的 HTML 可按内容和家族筛选示意图。检索时 `--adapt` 可借用其他家族的主体，`--brief` 精简输出，去掉它可取得区域坐标。公开版默认返回构图规则。
 
-```shell
-python weixing-ppt-style/scripts/query_layouts.py --query "技术路线" --profile research
-python weixing-ppt-style/scripts/query_layouts.py --query "科学证据" --profile weekly
-```
+成稿检查能提示圆角露边、虚线框标题缺底色、正文重复等情况。按 [核对计划](weixing-ppt-style/references/verification.md) 加 `--plan 核对.json` 可核对术语、证据对象和具名箭头。提示需要结合实际渲染复查，不能代替事实核实和视觉判断。
 
-脚本只读取包内文字索引，不依赖任何源PPT或图片目录。
+[可编辑组件](weixing-ppt-style/scripts/component-kit.mjs) 供具备兼容 Artifact Tool 环境的制作者使用，含共享版式适配、分色轮廓、图注、侧注和节点连线。见 [实现说明](weixing-ppt-style/references/implementation-notes.md)。其他演示工具可直接按版式与组件说明实施。安装本技能不会安装演示软件、字体或生图服务。
 
-## 实现与使用边界
-
-设计规则可以配合可用的演示文稿制作工具使用。`component-kit.mjs` 是 Artifact Tool 的可选构件辅助代码，需要相应的演示文稿对象；它不是独立生成器，不负责导出和渲染。具体接口、单位与图片格式说明见 [实现说明](weixing-ppt-style/references/implementation-notes.md)。
-
-分享版根据文字规则重建版式，实际效果仍取决于当前材料和逐页视觉检查。不要把素材不足补成虚构结果，也不要将整页截图作为可编辑PPT交付。用户另给明确模板时以该模板为准。
-
-当前发布为 `2.4-share`。`skill-manifest.json` 记录本次技能文件的大小和SHA-256，便于核对完整性。
+[文件清单](skill-manifest.json) 记录公开技能目录内各文件的 SHA-256。
