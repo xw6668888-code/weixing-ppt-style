@@ -64,7 +64,8 @@ def objects(tree, transform, skip, parent_rot=False):
         props = e.find('{*}spPr')
         tr = e.find('./*/{*}xfrm') if kind != 'graphicFrame' else e.find('{*}xfrm')
         if tr is None:
-            skip['inherited_or_missing_geometry'] += 1
+            placeholder = e.find('./*/{*}nvPr/{*}ph')
+            skip['layout_placeholder_geometry' if placeholder is not None else 'missing_geometry'] += 1
             continue
         off, ext = tr.find('{*}off'), tr.find('{*}ext')
         if off is None or ext is None:
@@ -278,7 +279,7 @@ def inspect(path, plan=None):
                 history.append((n,sig))
             report['pages'].append(dict(page=n,objects=len(items),pictures=sum(i.kind=='pic' for i in items),
                 charts=sum(i.geom=='chart' for i in items),tables=sum(i.geom=='table' for i in items),
-                connectors=sum(i.kind=='cxnSp' for i in items),notes=len(findings)))
+                connectors=sum(i.kind=='cxnSp' for i in items),finding_count=len(findings)))
             report['review'].extend(dict(page=n,**f) for f in findings)
     for key in plan:
         if not key.isdecimal() or str(int(key))!=key or not 1<=int(key)<=len(report['pages']):

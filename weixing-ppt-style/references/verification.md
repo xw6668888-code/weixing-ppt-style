@@ -30,4 +30,6 @@ python scripts/audit_pptx.py 成稿.pptx --plan 核对.json --out 首次检查.j
 | similar_body / repeated_band_and_conclusion | 分别比较正文几何和多页“贴顶色块加固定底条”的重复。先在缩略图中看是否服务同类对比，再决定保留或重排。只对用户要求留白或有意重复的页面设置上面的两个例外。 |
 | missing_endpoint_id / skipped | 检查断开端点。旋转组、继承坐标等未完整解析的地方直接对照成稿。 |
 
+每页的 finding_count 是待复核提示数。skipped 里的 layout_placeholder_geometry 表示占位符沿用了版式位置，文本仍参与检索。此项只说明未计算其几何位置，需要在放映图上核对。missing_geometry 则需要另查对象位置。
+
 报告中的 at 为换算到 1280 × 720 的近似左上角，ids 为页内对象号。未发现提示不代表页面已达到审美目标。脚本不改文件，不判定研究结论、图文语义、字体实装或外部图片许可。实际检查应先看全稿节奏，再看每页关键对象，最后放大题带、引线和图注。

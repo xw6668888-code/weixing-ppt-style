@@ -55,8 +55,8 @@
     },
     {
       "path": "weixing-ppt-style/references/verification.md",
-      "bytes": 2785,
-      "sha256": "2b0e08233c8b71e8b9b82f1f447bfb91381d5b5e9daafc9b6960a09ea3ba2f38"
+      "bytes": 3060,
+      "sha256": "5c91d9224f06f181ac5f38ac181c258824235876c8dbcbb423f555e02f8d8948"
     },
     {
       "path": "weixing-ppt-style/references/version.json",
@@ -70,8 +70,8 @@
     },
     {
       "path": "weixing-ppt-style/scripts/audit_pptx.py",
-      "bytes": 14348,
-      "sha256": "724d85ef4f91557c40ccf494e1d10e4cde1855f7dcade5fdc61df40e0c29a0dc"
+      "bytes": 14459,
+      "sha256": "7ec3dc82eaa98dbce8ab3355b28e0c05bee64135f8dfdf285fd202fa7bdddfa4"
     },
     {
       "path": "weixing-ppt-style/scripts/component-kit.mjs",
